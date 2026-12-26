@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-25T14:00:00+00:00",
-  "engine_commit_sha": "abfc577e285427093e0a7b4185ad35ceb1c1b6fc",
+  "engine_commit_sha": "dd5b612b809c9faa72d3ff640064971bc50ed1bc",
   "engine_version": "0.2.0",
   "entities": [
     {
@@ -11,7 +11,7 @@
       "entity_key": "accountant_spreadsheet_frustration",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-16T08:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
       "latest_attempt_error_class": "RuntimeError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
@@ -99,7 +99,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "MOMENTUM_UNPROVEN",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 238.00132895805555,
+      "temporal_evidence_age_hours_at_generation": 246.98552060305556,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     },
     {
@@ -108,7 +108,7 @@
       "entity_key": "accounting_caffeine_work_identity",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-16T08:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
       "latest_attempt_error_class": "TooManyRequestsError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
@@ -179,7 +179,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "MOMENTUM_UNPROVEN",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 238.00132895805555,
+      "temporal_evidence_age_hours_at_generation": 246.98552060305556,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     },
     {
@@ -190,7 +190,7 @@
       "entity_key": "bookish_emotional_damage_five_star",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-24T17:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
       "latest_attempt_error_class": "RuntimeError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
@@ -276,7 +276,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "DECELERATING",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 37.00132895805555,
+      "temporal_evidence_age_hours_at_generation": 45.985520603055555,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     },
     {
@@ -285,7 +285,7 @@
       "entity_key": "crochet_interruption_insider_humor",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-16T08:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
       "latest_attempt_error_class": "TooManyRequestsError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
@@ -354,7 +354,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "DECELERATING",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 238.00132895805555,
+      "temporal_evidence_age_hours_at_generation": 246.98552060305556,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     },
     {
@@ -365,7 +365,7 @@
       "entity_key": "dog_parent_dramatic_personality",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-16T08:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
       "latest_attempt_error_class": "RuntimeError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
@@ -451,7 +451,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "MOMENTUM_UNPROVEN",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 238.00132895805555,
+      "temporal_evidence_age_hours_at_generation": 246.98552060305556,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     },
     {
@@ -460,7 +460,7 @@
       "entity_key": "emotional_support_yarn_identity",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-16T08:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
       "latest_attempt_error_class": "TooManyRequestsError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
@@ -529,7 +529,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "DECELERATING",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 238.00132895805555,
+      "temporal_evidence_age_hours_at_generation": 246.98552060305556,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     },
     {
@@ -540,7 +540,7 @@
       "entity_key": "engineer_coffee_problem_solving",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-16T08:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
       "latest_attempt_error_class": "RuntimeError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
@@ -628,7 +628,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "VELOCITY_POSITIVE_ACCELERATION_UNPROVEN",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 238.00132895805555,
+      "temporal_evidence_age_hours_at_generation": 246.98552060305556,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     },
     {
@@ -639,7 +639,7 @@
       "entity_key": "engineering_stress_wordplay",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-15T18:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
       "latest_attempt_error_class": "RuntimeError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
@@ -727,7 +727,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "VELOCITY_POSITIVE_ACCELERATION_UNPROVEN",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 252.00132895805555,
+      "temporal_evidence_age_hours_at_generation": 260.98552060305553,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     },
     {
@@ -738,7 +738,7 @@
       "entity_key": "lawyer_billable_hour_humor",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-16T20:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
       "latest_attempt_error_class": "RuntimeError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
@@ -824,7 +824,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "MOMENTUM_UNPROVEN",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 226.00132895805555,
+      "temporal_evidence_age_hours_at_generation": 234.98552060305556,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     },
     {
@@ -835,7 +835,7 @@
       "entity_key": "librarian_expertise_identity",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-25T14:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
       "latest_attempt_error_class": "RuntimeError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
@@ -921,7 +921,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "DECELERATING",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 16.001328958055556,
+      "temporal_evidence_age_hours_at_generation": 24.985520603055555,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     },
     {
@@ -932,7 +932,7 @@
       "entity_key": "physical_therapy_anatomy_pun",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-16T08:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
       "latest_attempt_error_class": "RuntimeError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
@@ -1018,7 +1018,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "DECELERATING",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 238.00132895805555,
+      "temporal_evidence_age_hours_at_generation": 246.98552060305556,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     },
     {
@@ -1029,7 +1029,7 @@
       "entity_key": "pickleball_dink_insider_pun",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-16T08:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
       "latest_attempt_error_class": "RuntimeError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
@@ -1115,7 +1115,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "MOMENTUM_UNPROVEN",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 238.00132895805555,
+      "temporal_evidence_age_hours_at_generation": 246.98552060305556,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     },
     {
@@ -1124,8 +1124,8 @@
       "entity_key": "programmer_interruption_boundary",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-16T08:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
-      "latest_attempt_error_class": "TooManyRequestsError",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
+      "latest_attempt_error_class": "RuntimeError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
         "anchor_evidence_independent": true,
@@ -1193,7 +1193,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "MOMENTUM_UNPROVEN",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 238.00132895805555,
+      "temporal_evidence_age_hours_at_generation": 246.98552060305556,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     },
     {
@@ -1204,7 +1204,7 @@
       "entity_key": "spreadsheet_reflex_professional_identity",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-20T22:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
       "latest_attempt_error_class": "RuntimeError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
@@ -1290,7 +1290,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "MOMENTUM_UNPROVEN",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 128.00132895805555,
+      "temporal_evidence_age_hours_at_generation": 136.98552060305556,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     },
     {
@@ -1299,8 +1299,8 @@
       "entity_key": "teacher_voice_authority_identity",
       "independent_accelerating_surfaces": [],
       "last_successful_observed_at": "2026-12-24T23:00:00+00:00",
-      "latest_attempt_at": "2026-12-26T05:56:04.385417+00:00",
-      "latest_attempt_error_class": "RuntimeError",
+      "latest_attempt_at": "2026-12-26T14:55:11.326211+00:00",
+      "latest_attempt_error_class": "TooManyRequestsError",
       "latest_attempt_state": "SENSOR_GAP",
       "measurement_identity": {
         "anchor_evidence_independent": true,
@@ -1368,7 +1368,7 @@
       "signal_state_is_last_known_not_freshness_claim": true,
       "state": "MOMENTUM_UNPROVEN",
       "strong_commerce_acceleration": false,
-      "temporal_evidence_age_hours_at_generation": 31.001328958055556,
+      "temporal_evidence_age_hours_at_generation": 39.985520603055555,
       "temporal_evidence_freshness_at_generation": "STALE_OVER_THRESHOLD"
     }
   ],
@@ -1377,7 +1377,7 @@
     "minimum_pool_target": 14,
     "status": "PASS"
   },
-  "generated_at": "2026-12-26T06:00:04.784249+00:00",
+  "generated_at": "2026-12-26T14:59:07.874171+00:00",
   "measurement_identity_summary": {
     "anchor_gap_count": 15,
     "entity_count": 15,
