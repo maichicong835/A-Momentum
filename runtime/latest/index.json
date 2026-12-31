@@ -1,14 +1,14 @@
 {
   "schema": "A_MOMENTUM_PUBLIC_RUNTIME_INDEX",
   "engine_version": "0.2.0",
-  "provider_engine_commit_sha": "64e560a2d9f203df1cd1aaaf0fafc40573b703fe",
-  "workflow_run_id": 52915697137,
+  "provider_engine_commit_sha": "69adef10d393c35d23ec37fbf0ee7d075a9e54a0",
+  "workflow_run_id": 52999299729,
   "receipt_path": "runtime/latest/receipt.json",
-  "receipt_sha256": "1251daac93ee4f3b35c348003489538a9cc4a9bef2092fe842ccefb45132fb8b",
+  "receipt_sha256": "1e04079d91cafc883de8c680bc7fd8eab70e03fb6fdadc4a6469ae488f86d635",
   "sensor_result": "PASS_WITH_DATA",
-  "sensor_success_count": 2,
-  "sensor_gap_count": 13,
-  "fresh_entity_count": 2,
-  "fresh_entity_ratio": 0.133333,
+  "sensor_success_count": 1,
+  "sensor_gap_count": 14,
+  "fresh_entity_count": 1,
+  "fresh_entity_ratio": 0.066667,
   "credentials_used": false
 }

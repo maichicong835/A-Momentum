@@ -1,7 +1,7 @@
 {
   "schema": "A_MOMENTUM_DUE_PLAN",
   "engine_version": "0.2.0",
-  "as_of": "2026-12-31T06:26:05.300525+00:00",
+  "as_of": "2026-12-31T16:26:16.179105+00:00",
   "watch_count": 15,
   "due_count": 15,
   "not_due_count": 0,
@@ -12,7 +12,7 @@
       "cadence_class": "HOT",
       "cadence_hours": 4.0,
       "last_observed_at": "2026-12-16T08:00:00+00:00",
-      "elapsed_hours": 358.43480570138894,
+      "elapsed_hours": 368.43782752916667,
       "query_family": [
         "accountant sticker",
         "spreadsheet sticker",
@@ -37,7 +37,7 @@
       "cadence_class": "HOT",
       "cadence_hours": 4.0,
       "last_observed_at": "2026-12-15T18:00:00+00:00",
-      "elapsed_hours": 372.43480570138894,
+      "elapsed_hours": 382.43782752916667,
       "query_family": [
         "engineer sticker",
         "engineering humor sticker"
@@ -61,7 +61,7 @@
       "cadence_class": "HOT",
       "cadence_hours": 4.0,
       "last_observed_at": "2026-12-16T08:00:00+00:00",
-      "elapsed_hours": 358.43480570138894,
+      "elapsed_hours": 368.43782752916667,
       "query_family": [
         "dog parent sticker",
         "funny dog sticker"
@@ -85,7 +85,7 @@
       "cadence_class": "HOT",
       "cadence_hours": 4.0,
       "last_observed_at": "2026-12-16T08:00:00+00:00",
-      "elapsed_hours": 358.43480570138894,
+      "elapsed_hours": 368.43782752916667,
       "query_family": [
         "pickleball sticker",
         "dink sticker"
@@ -109,7 +109,7 @@
       "cadence_class": "HOT",
       "cadence_hours": 4.0,
       "last_observed_at": "2026-12-24T17:00:00+00:00",
-      "elapsed_hours": 157.43480570138888,
+      "elapsed_hours": 167.43782752916667,
       "query_family": [
         "bookish sticker",
         "book lover sticker",
@@ -134,7 +134,7 @@
       "cadence_class": "HOT",
       "cadence_hours": 4.0,
       "last_observed_at": "2026-12-16T08:00:00+00:00",
-      "elapsed_hours": 358.43480570138894,
+      "elapsed_hours": 368.43782752916667,
       "query_family": [
         "physical therapist sticker",
         "anatomy sticker",
@@ -159,7 +159,7 @@
       "cadence_class": "HOT",
       "cadence_hours": 4.0,
       "last_observed_at": "2026-12-16T08:00:00+00:00",
-      "elapsed_hours": 358.43480570138894,
+      "elapsed_hours": 368.43782752916667,
       "query_family": [
         "engineer sticker",
         "coffee engineer sticker"
@@ -183,7 +183,7 @@
       "cadence_class": "HOT",
       "cadence_hours": 4.0,
       "last_observed_at": "2026-12-16T20:00:00+00:00",
-      "elapsed_hours": 346.43480570138894,
+      "elapsed_hours": 356.43782752916667,
       "query_family": [
         "lawyer sticker",
         "legal humor sticker"
@@ -206,8 +206,8 @@
       "mechanism_key": "librarian_expertise_identity",
       "cadence_class": "HOT",
       "cadence_hours": 4.0,
-      "last_observed_at": "2026-12-29T11:00:00+00:00",
-      "elapsed_hours": 43.43480570138889,
+      "last_observed_at": "2026-12-31T05:00:00+00:00",
+      "elapsed_hours": 11.437827529166668,
       "query_family": [
         "librarian sticker",
         "library sticker"
@@ -230,8 +230,8 @@
       "mechanism_key": "spreadsheet_reflex_professional_identity",
       "cadence_class": "HOT",
       "cadence_hours": 4.0,
-      "last_observed_at": "2026-12-20T22:00:00+00:00",
-      "elapsed_hours": 248.43480570138888,
+      "last_observed_at": "2026-12-31T05:00:00+00:00",
+      "elapsed_hours": 11.437827529166668,
       "query_family": [
         "spreadsheet sticker",
         "finance sticker"
@@ -255,7 +255,7 @@
       "cadence_class": "WARM",
       "cadence_hours": 8.0,
       "last_observed_at": "2026-12-24T23:00:00+00:00",
-      "elapsed_hours": 151.43480570138888,
+      "elapsed_hours": 161.43782752916667,
       "query_family": [
         "teacher sticker",
         "teacher voice sticker"
@@ -279,7 +279,7 @@
       "cadence_class": "WARM",
       "cadence_hours": 8.0,
       "last_observed_at": "2026-12-16T08:00:00+00:00",
-      "elapsed_hours": 358.43480570138894,
+      "elapsed_hours": 368.43782752916667,
       "query_family": [
         "programmer sticker",
         "developer sticker",
@@ -304,7 +304,7 @@
       "cadence_class": "WARM",
       "cadence_hours": 8.0,
       "last_observed_at": "2026-12-16T08:00:00+00:00",
-      "elapsed_hours": 358.43480570138894,
+      "elapsed_hours": 368.43782752916667,
       "query_family": [
         "crochet sticker",
         "crochet humor sticker"
@@ -328,7 +328,7 @@
       "cadence_class": "WARM",
       "cadence_hours": 8.0,
       "last_observed_at": "2026-12-16T08:00:00+00:00",
-      "elapsed_hours": 358.43480570138894,
+      "elapsed_hours": 368.43782752916667,
       "query_family": [
         "yarn sticker",
         "crochet sticker",
@@ -353,7 +353,7 @@
       "cadence_class": "WARM",
       "cadence_hours": 8.0,
       "last_observed_at": "2026-12-16T08:00:00+00:00",
-      "elapsed_hours": 358.43480570138894,
+      "elapsed_hours": 368.43782752916667,
       "query_family": [
         "accountant sticker",
         "CPA sticker",
